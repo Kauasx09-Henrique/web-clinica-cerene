@@ -27,7 +27,7 @@ const EQUIPE = [
         status: "ativo",
         destaque: true,
         foto: "fotos/equipe/monica.jpg",
-        frase: "Atuação no desenvolvimento infantil, com foco na integração sensorial, saúde perinatal e promoção do desenvolvimento e da autonomia da criança.",
+        frase: "Atua na área de reabilitação infantil desde 1994, com formação em neurodesenvolvimento, integração sensorial de bebês e crianças e promoção da saúde funcional.",
         formacao: "Graduada em Terapia Ocupacional pela FCMMG (1993). Especialista em Saúde Perinatal, Desenvolvimento e Educação do Bebê pela UnB. Possui formações em Bobath Básico Pediátrico e Baby Avançado, Integração Sensorial de Ayres®, Integração Sensorial pela USC WPS e Advanced Intensive Mentorship – Level 1 (Star Institute). Treinamento nas escalas AIMS, TIMP, Denver, Bayley e HINE.",
     },
     {

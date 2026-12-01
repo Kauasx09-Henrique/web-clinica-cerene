@@ -66,7 +66,7 @@ export default function EspacoLocalizacao({
     fotos = FOTOS_PADRAO,
     endereco = "SEPS EQ 709/909, Lote A, 1º Subsolo, Clínica 05 — Centro Médico Júlio Adnet, Asa Sul",
     cidade = "Brasília — DF",
-    horario = "Segunda a sexta, das 8h às 20h; sábado, das 8h às 13h",
+    horario = "Segunda a sexta, das 8h às 20h",
     telefone = "(61) 3264-0030",
     embedUrl = MAPS_EMBED_URL,
 }) {
