@@ -158,7 +158,7 @@ const EQUIPE = [
         funcao: "Secretária",
         registro: "Recepção e agendamentos",
         cor: "ciano",
-        status: "inativo",
+        status: "ativo",
         foto: "",
         frase: "Primeiro acolhimento às famílias, agendamentos e organização da rotina da clínica.",
         formacao: "Atendimento humanizado às famílias da Clínica Cerene.",

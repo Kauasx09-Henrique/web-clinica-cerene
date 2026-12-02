@@ -20,14 +20,6 @@ const ESPECIALIDADES = [
         texto: "Apoio à alimetação, deglutição, comunicação, linguagem e fala, para que a criança se expresse e seja compreendida.",
     },
     {
-        id: "psicologia",
-        foto: "./fotos/especialidades/psicologia.webp",
-        cor: "ciano",
-        icone: "hand-heart",
-        titulo: "Psicologia",
-        texto: "Acolhimento para a criança e para a família, incluindo o acompanhamento de crianças com TEA.",
-    },
-    {
         id: "terapia-ocupacional",
         foto: "./fotos/especialidades/terapia-ocupacional.webp",
         cor: "verde",
@@ -35,6 +27,15 @@ const ESPECIALIDADES = [
         titulo: "Terapia ocupacional",
         texto: "Atividades que ampliam a autonomia no dia a dia, em casa e na escola.",
     },
+    {
+        id: "psicologia",
+        foto: "./fotos/especialidades/psicologia.webp",
+        cor: "ciano",
+        icone: "hand-heart",
+        titulo: "Psicologia",
+        texto: "Acolhimento para a criança e para a família, incluindo o acompanhamento de crianças com TEA.",
+    },
+
     {
         id: "psicopedagogia",
         foto: "./fotos/especialidades/psicopedagogia.webp",
