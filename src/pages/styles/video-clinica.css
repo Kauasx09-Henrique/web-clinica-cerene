@@ -9,8 +9,9 @@
 
   position: relative;
   width: 100%;
-  height: calc(100svh - 72px);
-  min-height: 540px;
+  max-width: 3840px;
+  aspect-ratio: 3840 / 2160;
+  margin: 0 auto;
   background: var(--vc-bg);
   color: var(--vc-ink);
   font-family: Lexend, "Segoe UI", system-ui, sans-serif;
@@ -119,7 +120,12 @@
 
 @media (max-width: 960px) {
   .vc {
+    aspect-ratio: auto;
     height: calc(100svh - 68px);
+  }
+
+  .vc__video {
+    object-fit: contain;
   }
 
   .vc__camada {

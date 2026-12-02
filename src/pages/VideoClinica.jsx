@@ -5,7 +5,7 @@ import "./styles/video-clinica.css";
 const EASE = [0.22, 1, 0.36, 1];
 
 export default function VideoClinica({
-    videoSrc = "video/video-clinica.MOV",
+    videoSrc = "video/video-clinica.mp4",
     posterSrc = "",
     eyebrow = "A clínica",
     titulo = "Um espaço pensado para acolher cada passo.",
@@ -39,6 +39,8 @@ export default function VideoClinica({
                         ref={videoRef}
                         className="vc__video"
                         src={videoSrc}
+                        width={3840}
+                        height={2160}
                         poster={posterSrc || undefined}
                         autoPlay
                         muted
