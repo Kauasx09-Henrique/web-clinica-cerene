@@ -39,7 +39,7 @@ function App() {
         <ComoFunciona agendarHref="#contato" />
         <Especialidades agendarHref="#contato" />
         <Equipe agendarHref="#contato" />
-        <VideoClinica videoSrc="video/video-clinica1.mp4" />
+        <VideoClinica videoSrc="/video/video-clinica1.mp4" />
         <EspacoLocalizacao
           endereco={Rodape.endereco}
           cidade={Rodape.cidade}
