@@ -21,7 +21,6 @@ const LINKS_MENU = [
   { label: "A clínica", href: "#clinica" },
   { label: "Contato", href: "#contato" },
 ];
-
 function App() {
   return (
     <>
