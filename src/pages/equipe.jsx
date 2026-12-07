@@ -159,7 +159,7 @@ const EQUIPE = [
         registro: "Recepção e agendamentos",
         cor: "ciano",
         status: "ativo",
-        foto: "",
+        foto: "fotos/equipe/secretaria.jpg",
         frase: "Primeiro acolhimento às famílias, agendamentos e organização da rotina da clínica.",
         formacao: "Atendimento humanizado às famílias da Clínica Cerene.",
     },
